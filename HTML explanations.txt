@@ -1,0 +1,40 @@
+The core difference is that <p> is a block-level element used for paragraphs of text, while <span> is an inline container used to style or manipulate small fragments of text. [1, 2] 
+## Quick Comparison
+
+| Feature | <p> (Paragraph) | <span> (Span) |
+|---|---|---|
+| Display Type | Block-level: Takes up the full width available and starts on a new line. | Inline: Takes up only as much width as its content and stays on the same line. |
+| Semantic Meaning | Yes: Tells the browser and search engines that the content is a text paragraph. | No: It is a generic, neutral container with no inherent structural meaning. |
+| Default Margin | Has default top and bottom margins to separate text blocks. | Has zero default margins or padding. |
+| Nesting Rules | Can contain <span> tags, but cannot contain other block elements. | Can be placed inside <p> tags, but cannot wrap around <p> tags. |
+
+## When to use <p>
+Use <p> when you are writing standalone blocks of text, such as articles, descriptions, or multi-sentence paragraphs. [3, 4] 
+
+<p>This is the first paragraph of an article.</p>
+<p>This is the second paragraph, which automatically starts on a new line.</p>
+
+## When to use <span>
+Use <span> when you need to target a specific word or phrase inside a larger block of text to apply a CSS class, inline style, or JavaScript hook. [2, 5] 
+
+<p>Please click the <span style="color: red; font-weight: bold;">Submit</span> button to finish.</p>
+
+------------------------------
+
+
+HTML Formatting Elements
+Formatting elements were designed to display special types of text:
+
+<b> - Bold text
+<strong> - Important text
+<i> - Italic text
+<em> - Emphasized text Special text ex: in other language
+<mark> - Marked text
+<small> - Smaller text
+<del> - Deleted text
+<ins> - Inserted text
+<sub> - Subscript text
+<sup> - Superscript text
+---------------------------------------
+Images:
+
